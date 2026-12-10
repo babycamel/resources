@@ -89,9 +89,6 @@ A PlosOne article about marmap [marmap: A Package for Importing, Plotting and An
 [ocedata](https://cran.r-project.org/web/packages/ocedata/index.html) Data packages to support oce.
 
 
-
-
-
 ### Coral Reefs
 
 [pointcoral](https://github.com/cran/pointcoral) An R package for processing coral reef photo survey data.
@@ -135,6 +132,8 @@ OPenEM Electronic monitoring software [OpenEM](https://github.com/openem-team/op
 ## Data
 
 [FishNet AI](https://www.fishnet.ai/home) Training datasets for machine learning in fisheries.
+
+[OneBenthicR](https://github.com/CefasRepRes/OneBenthicR) Developed by CEFAS a tool to access OneBenthic datasets and other tools.
 
 [Ships in Satellite Imagery (Kaggle)](https://www.kaggle.com/rhammell/ships-in-satellite-imagery) This is a labelled dataset for a Kaggle competition for ship classification. An example of a CNN for this here [Towards data science code example](https://towardsdatascience.com/classifying-ships-in-satellite-imagery-with-neural-networks-944024879651)
 
